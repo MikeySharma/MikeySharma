@@ -15,7 +15,7 @@
 
 ```python
 class MikeySharma:
-    role       = "Software Engineer & Data/ML Infrastructure"
+    role       = "Software Engineer & AI/ML Specialist"
     location   = "Kathmandu, Nepal"
 
     company    = [
