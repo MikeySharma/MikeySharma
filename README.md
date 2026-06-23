@@ -61,7 +61,7 @@ class MikeySharma:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,c,go,rust,bash" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,c,,bash" />
 
 </div>
 
