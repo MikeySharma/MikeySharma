@@ -61,7 +61,7 @@ class MikeySharma:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,c,,bash" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,c,bash" />
 
 </div>
 
@@ -124,16 +124,6 @@ class MikeySharma:
 |---|---|---|---|
 | **2026 — Present** | **BSc (Hons) Software Engineering** | **University of Bedfordshire** | Distributed systems, scalable architectures, microservices, and database engineering. |
 | **2023 — 2025** | **Higher Secondary — Computer Science** | **Dhanusha Science Campus** | Algorithms, object-oriented programming, and discrete computational structures. |
-
----
-
-# Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MikeySharma&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
 
 ---
 
