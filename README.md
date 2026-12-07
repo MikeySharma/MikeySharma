@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Mikey Sharma — Software Engineer & AI/ML Specialist" />
+<img src="./header.svg" width="100%" alt="Mikey Sharma — Software Engineer" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mikeysharma.com-6d28d9?style=for-the-badge&logo=vercel&logoColor=white)](https://www.mikeysharma.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mikeysharma.com-fec544?style=for-the-badge&logo=vercel&logoColor=black)](https://www.mikeysharma.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-fec544?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://www.mikeysharma.com/resume)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mikey--sharma-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mikey-sharma)
-[![Twitter](https://img.shields.io/badge/Twitter-Mikey__Sharma-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Mikey__Sharma)
+[![X](https://img.shields.io/badge/X-Mikey__Sharma-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Mikey__Sharma)
 [![Email](https://img.shields.io/badge/Email-support%40mikeysharma.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:support@mikeysharma.com)
 
 </div>
@@ -15,130 +16,87 @@
 
 ```python
 class MikeySharma:
-    role       = "Software Engineer & AI/ML Specialist"
-    location   = "Kathmandu, Nepal"
+    role       = "Software Engineer"
+    location   = "Kathmandu, Nepal · Remote"
 
-    company    = [
-        "Neelgai Technologies",
-        "Danfe.ai"
-    ]
+    company    = "Neelgai Technologies"
+    products   = ["Danfe.ai", "Neelcamp"]
 
     focus = [
-        "Data Engineering",
-        "SEO Infrastructure",
-        "ETL Pipelines",
-        "RAG Systems",
-        "System Architecture"
+        "AI/LLM Systems",
+        "RAG & Retrieval",
+        "ETL & Data Pipelines",
+        "Full-Stack Engineering"
     ]
 
-    education  = "BSc (Hons) Software Engineering"
+    education  = "BSc (Hons) Software Engineering (in progress)"
     university = "University of Bedfordshire"
 
-    languages  = [
-        "English",
-        "Nepali",
-        "Hindi",
-        "Maithili"
-    ]
+    languages  = ["English", "Nepali", "Hindi", "Maithili"]
 
-    available_for_collaboration = True
+    open_to_remote = True
 ```
 
 ---
 
 # Current Work
 
-> Scaling real-time data systems and AI-powered intelligence infrastructure at **Neelgai Technologies** and **Danfe.ai**.
+> Building AI and data products at **Neelgai Technologies**: financial intelligence at **Danfe**, structured extraction at **Neelcamp**.
 
-- ⚙️ Engineering high-throughput, fault-tolerant **ETL pipelines** for financial market intelligence and large-scale analytical processing.
-- 🔍 Building **SEO-driven architectures** and production-ready **RAG systems** for deep information retrieval and semantic intelligence extraction.
-- 🛠️ Developing scalable backend systems, interactive frontend visualizations, and secure API infrastructures optimized for performance.
+- **Danfe:** LangChain routing and earnings-report RAG over Qdrant, with the APIs and React UI behind the assistant.
+- **Neelcamp:** Playwright crawl, header-aware chunking, 3,072-dim embeddings, and map-reduce LLM extraction validated with Pydantic.
+- **Stack:** Python, FastAPI, TypeScript, React, PostgreSQL, Redis, AWS S3.
 
 ---
+
 # Tech Stack
 
-## Languages & Core Engineering
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,c,bash" />
-
-</div>
-
----
-
-## Frontend Engineering
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,html,css,figma" />
-
-</div>
-
----
-
-## Backend & Data Systems
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mongodb,redis,firebase,supabase" />
-
-</div>
-
----
-
-## AI & Infrastructure
-
-<div align="center">
-
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,cpp,bash" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mongodb,mysql,redis" />
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,docker,aws,linux,nginx,git,githubactions" />
 
 </div>
+
+**AI/ML:** LangChain · RAG · LLM Agents · OpenAI · Gemini · Qdrant · NLP · Computer Vision
 
 ---
 
 # Featured Projects
 
-| Project | Description | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| **[Danfe.ai](https://danfe.ai)** | AI-powered financial intelligence platform with market heatmaps, NLP sentiment analysis, AI portfolio insights, and trading intelligence systems. | `Next.js` `TypeScript` `TensorFlow` `PostgreSQL` `AWS` |
-| **[KaamSathi](https://github.com/MikeySharma/kaamsathi-ai-powered-app)** | AI-driven career platform featuring resume generation, interview preparation, skill assessments, and adaptive learning systems. | `Next.js 15` `TypeScript` `Google Gemini` `Tavily API` |
-| **[Art of Mithila](https://github.com/MikeySharma/Art-Of-Mithila)** | Deep learning image classification system for traditional Nepali art using transfer learning with VGG16. | `TensorFlow` `Keras` `VGG16` `Django` |
-| **[Horizon Banking](https://mikey-banking.vercel.app)** | Modern banking platform with real-time payment systems, Plaid integration, and financial account management. | `Next.js` `TypeScript` `Appwrite` `Plaid` `Dwolla` |
-| **[eMithila](https://emithila.netlify.app/)** | Full-scale e-commerce platform with authentication, cart systems, order workflows, and admin analytics dashboards. | `React.js` `Node.js` `MongoDB` `Redux` `Stripe` |
+| **[Danfe Financial Intelligence Platform](https://www.mikeysharma.com/projects/danfe-financial-intelligence-platform)** | Live market data, news sentiment, portfolio analytics, and a RAG assistant over earnings transcripts. | `TypeScript` `React` `Node.js` `LangChain` `Qdrant` `PostgreSQL` `Redis` |
+| **[Neelcamp AI ETL Pipeline](https://www.mikeysharma.com/projects/neelcamp-ai-etl-pipeline)** | Crawls camp provider sites, builds a Qdrant index, and extracts validated records with LLM map-reduce. | `Python` `FastAPI` `Playwright` `Qdrant` `OpenAI` `Gemini` `AWS S3` |
+| **[SilentWords](https://github.com/MikeySharma/capstone-project)** | Sign language learning platform with real-time hand-landmark detection and Vision Transformer classification. | `Next.js` `TypeScript` `.NET` `Flask` `MediaPipe` `TensorFlow` |
+
+**More:** [KaamSathi](https://github.com/MikeySharma/kaamsathi-ai-powered-app) · [Art of Mithila](https://github.com/MikeySharma/Art-Of-Mithila) · [Horizon Banking](https://mikey-banking.vercel.app) · [eMithila](https://emithila.netlify.app)
 
 ---
 
-# Professional Experience
+# Experience
 
-| Timeline | Role | Organization | Contributions |
+| Timeline | Role | Organization | Focus |
 |---|---|---|---|
-| **2024 — Present** | **Software Engineer** | **Neelgai Technologies / Danfe.ai** | Architecting financial ETL systems, deploying scalable SEO infrastructures, engineering RAG pipelines, and optimizing production-grade backend systems. |
-| **2023 — 2024** | **Software Engineer (Freelance)** | **Upwork** | Managed production Linux servers across Europe, optimized Nginx infrastructures, developed secure mail systems, and automated CI/CD deployment pipelines. |
+| **Nov 2024 — Present** | **Software Engineer** | **Neelgai Technologies** (Remote) | Danfe financial intelligence and the Neelcamp ETL pipeline: LangChain RAG, Qdrant retrieval, FastAPI services, PostgreSQL and Redis. |
+| **Nov 2023 — Oct 2024** | **Software Engineer (Freelance)** | **Upwork** | Production Linux servers across Europe, Nginx, secure mail, CI/CD, and direct client delivery. |
 
 ---
 
 # Education
 
-| Timeline | Degree | Institution | Focus |
-|---|---|---|---|
-| **2026 — Present** | **BSc (Hons) Software Engineering** | **University of Bedfordshire** | Distributed systems, scalable architectures, microservices, and database engineering. |
-| **2023 — 2025** | **Higher Secondary — Computer Science** | **Dhanusha Science Campus** | Algorithms, object-oriented programming, and discrete computational structures. |
-
----
-
-# Philosophy
-
-```txt
-Build systems that scale.
-Engineer software that survives.
-Design infrastructure that performs.
-```
+| Degree | Institution | Focus |
+|---|---|---|
+| **BSc (Hons) Software Engineering** — in progress | **University of Bedfordshire** | Software development, system design, advanced computing, and software engineering practice. |
 
 ---
 
 <div align="center">
 
 ### "Code is temporary. Architecture compounds."
+
+<img src="./footer.svg" width="100%" alt="" />
 
 </div>
