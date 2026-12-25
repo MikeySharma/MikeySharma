@@ -89,7 +89,7 @@ class MikeySharma:
 
 | Degree | Institution | Focus |
 |---|---|---|
-| **BSc (Hons) Software Engineering** — in progress | **University of Bedfordshire** | Software development, system design, advanced computing, and software engineering practice. |
+| **BSc (Hons) Software Engineering** | **University of Bedfordshire** | Software development, system design, advanced computing, and software engineering practice. |
 
 ---
 
